@@ -1,0 +1,10 @@
+[package]
+name = "hello_game"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+mini2d = { path = "../../mini2d" }
+glam = { version = "0.29", features = ["bytemuck"] }
+winit = "0.30"
